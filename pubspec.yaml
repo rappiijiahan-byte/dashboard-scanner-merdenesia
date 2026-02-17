@@ -1,0 +1,47 @@
+name: scanner_merdenesia
+description: "Aplikasi Scanner Arsip Dokumen Desa Merden"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.8
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # Database
+  sqflite: any
+  path_provider: any
+  path: any
+
+  # Scanner & Image
+  cunning_document_scanner: any
+  image: any
+  google_mlkit_text_recognition: any
+
+  # PDF & Export
+  pdf: any
+  printing: any
+  share_plus: any
+
+  # UI & State
+  provider: any
+  google_fonts: any
+  intl: any
+  shared_preferences: any
+
+  # Security & Permissions
+  permission_handler: any
+  local_auth: any
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter:
+  uses-material-design: true

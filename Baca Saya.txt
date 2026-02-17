@@ -1,0 +1,101 @@
+# BACA SAYA - PANDUAN PENGGUNAAN APLIKASI SCANNER DESA MERDEN
+
+## TENTANG APLIKASI
+Scanner Desa Merden adalah aplikasi pemindai dokumen digital yang dirancang khusus untuk kebutuhan arsip dan administrasi desa. Aplikasi ini memungkinkan perangkat desa dan warga untuk memindai, menyimpan, dan mengelola arsip surat/dokumen kependudukan dan pertanahan secara digital dengan aman, cepat, dan terorganisir.
+
+---
+
+## FITUR UTAMA (CORE FEATURES)
+
+1.  **Pemindai Cerdas (Smart Scan)**
+    -   Mendeteksi tepi dokumen secara otomatis.
+    -   Memotong (Crop) bagian yang tidak perlu.
+    -   Meluruskan perspektif dokumen miring.
+
+2.  **Filter & Edit Dokumen**
+    -   **Mode Hitam-Putih (B/W)**: Membuat teks lebih tajam dan jelas, ideal untuk fotokopi atau arsip resmi.
+    -   **Mode Asli**: Menyimpan warna asli dokumen (Foto/KTP).
+    -   **Rotasi**: Memutar gambar 90 derajat jika posisi salah saat scan.
+
+3.  **Watermark Otomatis (Stempel Desa)**
+    -   Menambahkan stempel digital "DOKUMEN NEGARA - DESA MERDEN" secara otomatis pada dokumen yang disimpan (Opsional).
+    -   Menjaga validitas dan keamanan dokumen.
+
+4.  **Manajemen Arsip Terpadu**
+    -   Pengelompokan berdasarkan kategori: **Kependudukan**, **Pertanahan**, **Bansos**, **Surat Keluar**.
+    -   Penyimpanan data lokal yang aman di dalam perangkat.
+
+5.  **Keamanan Tingkat Lanjut**
+    -   **Kunci PIN**: Melindungi akses aplikasi dengan 6 digit PIN.
+    -   **Biometrik**: Masuk cepat menggunakan Sidik Jari (Fingerprint) yang terdaftar di HP.
+    -   **Enkripsi**: Data tersimpan aman di penyimpanan lokal.
+
+6.  **Ekspor & Berbagi (Share)**
+    -   Bagikan dokumen dalam format **PDF** multi-halaman.
+    -   Bagikan sebagai gambar (JPG/PNG).
+    -   Kirim langsung ke WhatsApp atau Email.
+
+7.  **Pencarian Cepat & Statistik**
+    -   Cari dokumen berdasarkan **Judul**, **NIK Pemilik**, atau **Kategori**.
+    -   Pantau jumlah arsip dan penggunaan penyimpanan lewat Dashboard Statistik.
+
+---
+
+## ALUR PENGGUNAAN (APP FLOW)
+
+### 1. Masuk Aplikasi (Login)
+-   Buka aplikasi.
+-   Masukkan **6 digit PIN** keamanan Anda.
+-   Atau gunakan **Sidik Jari** (jika sudah diaktifkan di menu Pengaturan).
+
+### 2. Memindai Dokumen (Scan)
+-   Di halaman utama (Dashboard), tekan tombol **KAMERA (ikon Scan)** di tengah bawah.
+-   Arahkan kamera ke dokumen. Pastikan pencahayaan cukup.
+-   Aplikasi akan otomatis mendeteksi tepi kertas (kotak biru).
+-   Tekan tombol **Capture** (lingkaran putih).
+-   Anda bisa memindai banyak halaman sekaligus.
+-   Tekan tombol **Selesai** (ceklis) jika semua halaman sudah di-scan.
+
+### 3. Edit & Preview
+-   Halaman Preview akan muncul.
+-   **Rotasi**: Tekan ikon putar di pojok kanan atas gambar untuk memutar 90 derajat.
+-   **Hapus**: Tekan ikon tong sampah untuk menghapus halaman yang salah.
+-   Tekan **Lanjut** untuk menyimpan.
+
+### 4. Simpan Arsip
+-   Isi formulir penyimpanan:
+    -   **Judul Dokumen**: Isi nama dokumen (Wajib, misal: KK Bpk. Budi).
+    -   **NIK Pemilik**: Isi NIK (Opsional, untuk pencarian mudah).
+    -   **Kategori**: Pilih kategori (Kependudukan/Umum/dll).
+    -   **Filter**: Pilih 'B/W' (Hitam Putih) atau 'Asli'.
+    -   **Watermark**: Centang untuk memberi cap stempel desa.
+-   Tekan tombol **Simpan Dokumen**. Data akan tersimpan di database HP.
+
+### 5. Mengelola & Mencari Arsip
+-   Masuk ke menu **Arsip** (ikon folder di bawah).
+-   Gunakan kolom **Cari** di atas untuk mengetik nama atau NIK.
+-   Filter berdasarkan kategori dengan menekan tombol kategori (chip) di atas.
+-   Klik pada kartu arsip untuk melihat detail dokumen.
+
+### 6. Berbagi & Ekspor
+-   Buka detail arsip yang ingin dibagikan.
+-   Tekan tombol **Share** (ikon bagikan) di pojok kanan atas.
+-   Pilih format (PDF atau Gambar) dan kirim ke WhatsApp / Email.
+
+### 7. Pengaturan (Settings)
+-   Buka menu **Pengaturan** (ikon gerigi).
+-   **Tema**: Ubah tampilan (Mode Terang / Mode Gelap).
+-   **Keamanan**: 
+    -   **Ganti PIN**: Ubah kode akses aplikasi (Default: 1234).
+    -   **Biometrik**: Aktifkan Sidik Jari.
+-   **Hapus Data**: Menu darurat untuk menghapus seluruh data arsip (Hati-hati!).
+
+---
+
+## CATATAN TEKNIS PENTING
+-   **Penyimpanan Lokal (Offline)**: Data tersimpan di memori internal HP Anda demi keamanan privasi. Aplikasi tidak mengunggah data ke server cloud internet.
+-   **Backup**: Jika aplikasi dihapus (uninstall) tanpa backup manual, data arsip akan hilang.
+-   **Performa**: Untuk hasil scan terbaik, pastikan lensa kamera bersih dan cahaya ruangan terang.
+
+---
+*Dibuat oleh Wahyu Hidayatulloh- Scanner Merdenesia*

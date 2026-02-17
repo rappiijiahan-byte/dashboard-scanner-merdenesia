@@ -1,0 +1,45 @@
+# ANALISIS APLIKASI SCANNER DESA MERDEN
+
+Berikut adalah rincian kelebihan dan kekurangan aplikasi ini berdasarkan fitur teknis dan kegunaannya untuk administrasi desa.
+
+## ✅ KELEBIHAN (ADVANTAGES)
+
+1.  **Keamanan Data Tinggi (Privacy First)**
+    -   **Penyimpanan Lokal**: Semua data dan gambar dokumen tersimpan di dalam memori HP (SQLite), tidak diunggah ke server internet. Ini sangat penting untuk menjaga kerahasiaan data warga (NIK, KK, Sertifikat).
+    -   **Kunci Ganda**: Dilengkapi PIN dan Biometrik (Sidik Jari) untuk membuka aplikasi.
+    -   **Auto-Lock**: Aplikasi otomatis terkunci jika ditinggalkan atau di-minimize, mencegah akses tidak sah.
+
+2.  **Spesialisasi Administrasi Desa**
+    -   **Kategori Terstruktur**: Sudah disiapkan kategori khusus seperti Kependudukan, Pertanahan, Bansos, dan Surat Keluar.
+    -   **Watermark Otomatis**: Fitur stempel digital "DOKUMEN NEGARA" otomatis menjaga validitas dokumen saat dibagikan.
+    -   **Metadata**: Menyimpan NIK Pemilik dan Judul Dokumen untuk memudahkan pencarian.
+
+3.  **Teknologi Smart Scan & OCR (Offline)**
+    -   **Auto-Crop**: Mendeteksi tepi kertas otomatis saat memindai.
+    -   **OCR (Optical Character Recognition)**: Bisa membaca teks di dalam gambar secara offline (tanpa internet) menggunakan Google ML Kit. Berguna untuk menyalin NIK atau nama dari KTP/KK.
+    -   **Filter Dokumen**: Mode Hitam-Putih (B/W) membuat teks dokumen lama/buram menjadi tajam dan jernih, seperti hasil fotokopi bersih.
+
+4.  **Performa & UX**
+    -   **Ringan & Cepat**: Dibangun dengan Flutter, performa native yang mulus.
+    -   **Dark Mode**: Mendukung mode gelap untuk kenyamanan mata saat bekerja malam hari.
+    -   **Tanpa Internet**: Aplikasi bisa berjalan 100% tanpa koneksi internet.
+
+## ⚠️ KEKURANGAN (LIMITATIONS)
+
+1.  **Tidak Ada Cloud Sync (Sinkronisasi)**
+    -   Karena berbasis penyimpanan lokal (Offline-First), data hanya ada di satu HP.
+    -   **Resiko**: Jika HP hilang, rusak, atau di-reset pabrik tanpa backup manual, data arsip akan hilang permanen.
+    -   **Kolaborasi**: Perangkat desa tidak bisa mengakses satu database arsip yang sama secara bersamaan dari HP berbeda.
+
+2.  **Ketergantungan Memori Perangkat**
+    -   Semakin banyak dokumen yang discan, semakin besar ruang memori internal HP yang terpakai. Tidak cocok untuk ratusan ribu arsip jangka panjang jika memori HP kecil.
+
+3.  **Fitur Edit PDF Terbatas**
+    -   Aplikasi ini fokus pada *scanning* dan *archiving*. Fitur edit PDF lanjutan seperti *tanda tangan digital*, *anotasi/coret-coret*, atau *merge/split PDF* belum tersedia secara mendalam.
+
+4.  **Platform Android**
+    -   Saat ini dioptimalkan khusus untuk Android (APK). Versi iOS (iPhone) belum dikonfigurasi sepenuhnya.
+
+---
+**KESIMPULAN:**
+Aplikasi ini sangat cocok sebagai **"Dompet Digital Arsip Desa"** yang aman dan personal bagi perangkat desa untuk menyimpan salinan dokumen penting warga secara cepat di saku mereka. Namun, untuk sistem pengarsipan pusat balai desa skala besar yang butuh kolaborasi banyak staf, disarankan tetap memiliki backup di komputer/server fisik.
